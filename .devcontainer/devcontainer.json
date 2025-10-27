@@ -1,0 +1,14 @@
+{
+  "name": "TFX Next.js",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "forwardPorts": [3000],
+  "postCreateCommand": "bash -lc 'rm -f README.md && npx --yes create-next-app@latest . --ts --eslint --tailwind --app --src-dir --use-npm --import-alias \"@/*\" && npm run dev'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss"
+      ]
+    }
+  }
+}
